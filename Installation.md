@@ -1,5 +1,3 @@
-###Code installation:
-
 Please download the latest version v1.0 here: https://github.com/FranckLab/SerialTrack/releases
 Unzip/extract the downloaded zip file.
 
